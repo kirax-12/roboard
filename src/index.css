@@ -1,0 +1,189 @@
+:root {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  color: #17233b;
+  background: #f6f4ec;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+}
+
+.app {
+  max-width: 880px;
+  margin: 0 auto;
+  padding: 32px 20px 64px;
+}
+
+.app__header h1 {
+  font-size: 40px;
+  margin: 0 0 4px;
+}
+
+.app__header p {
+  margin: 0 0 24px;
+  color: #5a6577;
+}
+
+.app__error {
+  background: #ffe1e1;
+  border: 2px solid #17233b;
+  border-radius: 10px;
+  padding: 10px 14px;
+}
+
+.app__empty {
+  color: #5a6577;
+  line-height: 1.5;
+}
+
+.game-search label {
+  display: block;
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+
+.game-search__row {
+  display: flex;
+  gap: 10px;
+}
+
+.game-search input {
+  flex: 1;
+  padding: 12px 14px;
+  font-size: 16px;
+  border: 2px solid #17233b;
+  border-radius: 10px;
+  background: #fff;
+}
+
+.game-search button {
+  padding: 12px 20px;
+  font-size: 16px;
+  font-weight: 700;
+  color: #17233b;
+  background: #ffd23f;
+  border: 2px solid #17233b;
+  border-radius: 10px;
+  box-shadow: 3px 3px 0 #17233b;
+  cursor: pointer;
+}
+
+.game-search button:disabled {
+  opacity: 0.6;
+  cursor: wait;
+}
+
+.game-search__error {
+  color: #b3261e;
+}
+
+.game-card,
+.compare {
+  margin-top: 28px;
+  background: #fff;
+  border: 2px solid #17233b;
+  border-radius: 14px;
+  box-shadow: 5px 5px 0 #17233b;
+  padding: 20px;
+}
+
+.game-card__header {
+  display: flex;
+  gap: 16px;
+  align-items: center;
+  margin-bottom: 16px;
+}
+
+.game-card__header img {
+  border-radius: 12px;
+  border: 2px solid #17233b;
+}
+
+.game-card__header h2 {
+  margin: 0;
+  font-size: 24px;
+}
+
+.game-card__meta {
+  margin: 2px 0 0;
+  color: #5a6577;
+  font-size: 14px;
+}
+
+.stat-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 12px;
+}
+
+.stat-card {
+  background: #f6f4ec;
+  border: 2px solid #17233b;
+  border-radius: 10px;
+  padding: 12px 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.stat-card__label {
+  font-size: 12px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: #5a6577;
+}
+
+.stat-card__value {
+  font-size: 26px;
+  font-weight: 800;
+}
+
+.stat-card__hint {
+  font-size: 13px;
+  color: #5a6577;
+}
+
+.compare table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 12px;
+}
+
+.compare td {
+  padding: 10px 8px;
+  border-top: 1px solid #d8d2c0;
+  font-size: 16px;
+}
+
+.compare td:first-child {
+  text-align: right;
+  width: 35%;
+}
+
+.compare td:last-child {
+  width: 35%;
+}
+
+.compare__label {
+  text-align: center;
+  font-weight: 700;
+  color: #5a6577;
+  font-size: 13px;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.compare__better {
+  font-weight: 800;
+  background: #e4f9e8;
+}
+
+.compare__vs {
+  color: #b3261e;
+  font-size: 18px;
+}
